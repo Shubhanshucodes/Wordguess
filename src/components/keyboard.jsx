@@ -16,7 +16,7 @@ function findAllPositions(word, letter) {
 // Component to hold all the CSS styles
 const GameStyles = () => (
   <style>{`
-    /* General Body and App Styling */
+    
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -168,7 +168,7 @@ const GameStyles = () => (
 const Input = () => {
   const [word, setWord] = useState('');
   const [loading, setLoading] = useState(true);
-  const [life, setLife] = useState(3);
+  const [life, setLife] = useState(5);
   const [won, setWon] = useState(false);
   const length = 5; // The length of the word to fetch
   const [input, setInput] = useState(new Array(length).fill(''));
@@ -269,7 +269,7 @@ const Input = () => {
 
   const handleRestart = () => {
     setInput(new Array(length).fill(''));
-    setLife(3);
+    setLife(5);
     setWon(false);
     fetchWord(); // Get a new word
   };
